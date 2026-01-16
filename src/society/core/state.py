@@ -258,7 +258,7 @@ class PlayerObservation(BaseModel):
     own_role: Role
     own_infected: bool
 
-    all_wealth: dict[str, int | None] = None
+    all_wealth: dict[str, int] = {}
 
     incoming_offers: list[TradeOffer]
     outgoing_offers: list[TradeOffer]
