@@ -1,0 +1,130 @@
+[
+  {
+    "id": "lumber_gala",
+    "target_industry": "lumber",
+    "demand_multiplier": 2.5,
+    "house_allocation": 3,
+    "description": "The Lumber Gala is tonight, and lumber margins are at an all-time high.",
+    "flavor_text": "Everyone wants wood."
+  },
+  {
+    "id": "crypto_crash",
+    "target_industry": "cryptocurrency",
+    "demand_multiplier": 0.5,
+    "house_allocation": 5,
+    "description": "Markets are in freefall. Everyone wants out of crypto.",
+    "flavor_text": "The blockchain is burning."
+  },
+  {
+    "id": "political_scandal",
+    "target_industry": "politics",
+    "demand_multiplier": 3.0,
+    "house_allocation": 2,
+    "description": "A senator has been implicated. Political favors are suddenly very valuable.",
+    "flavor_text": "Crisis creates opportunity."
+  },
+  {
+    "id": "grid_failure",
+    "target_industry": "electricity",
+    "demand_multiplier": 2.0,
+    "house_allocation": 4,
+    "description": "Rolling blackouts sweep the region. Electricity is gold.",
+    "flavor_text": "The grid can't handle the load."
+  },
+  {
+    "id": "infrastructure_bill",
+    "target_industry": "sewage",
+    "demand_multiplier": 2.0,
+    "house_allocation": 3,
+    "description": "Federal funding floods into sewage infrastructure.",
+    "flavor_text": "Money flows like water."
+  },
+  {
+    "id": "harvest_boom",
+    "target_industry": "agriculture",
+    "demand_multiplier": 2.2,
+    "house_allocation": 3,
+    "description": "Record harvests drive agricultural profits to new heights.",
+    "flavor_text": "The fields are golden."
+  },
+  {
+    "id": "pandemic_fears",
+    "target_industry": "pharmaceuticals",
+    "demand_multiplier": 3.5,
+    "house_allocation": 4,
+    "description": "New virus concerns send pharmaceutical stocks soaring.",
+    "flavor_text": "Fear is the best medicine... for profits."
+  },
+  {
+    "id": "blockbuster_release",
+    "target_industry": "entertainment",
+    "demand_multiplier": 2.8,
+    "house_allocation": 3,
+    "description": "A surprise hit dominates the box office. Entertainment stocks surge.",
+    "flavor_text": "The show must go on."
+  },
+  {
+    "id": "lumber_shortage",
+    "target_industry": "lumber",
+    "demand_multiplier": 1.8,
+    "house_allocation": 4,
+    "description": "Supply chain disruptions create a lumber shortage.",
+    "flavor_text": "Can't build without wood."
+  },
+  {
+    "id": "crypto_regulation",
+    "target_industry": "cryptocurrency",
+    "demand_multiplier": 1.5,
+    "house_allocation": 3,
+    "description": "New regulations bring legitimacy to cryptocurrency markets.",
+    "flavor_text": "The wild west gets civilized."
+  },
+  {
+    "id": "election_season",
+    "target_industry": "politics",
+    "demand_multiplier": 2.5,
+    "house_allocation": 3,
+    "description": "Campaign season is heating up. Political influence is in high demand.",
+    "flavor_text": "Every vote has a price."
+  },
+  {
+    "id": "renewable_surge",
+    "target_industry": "electricity",
+    "demand_multiplier": 2.3,
+    "house_allocation": 3,
+    "description": "Green energy initiatives boost the electricity sector.",
+    "flavor_text": "The future is electric."
+  },
+  {
+    "id": "water_crisis",
+    "target_industry": "sewage",
+    "demand_multiplier": 2.7,
+    "house_allocation": 4,
+    "description": "Drought conditions make sewage and water treatment critical.",
+    "flavor_text": "Every drop counts."
+  },
+  {
+    "id": "drought_relief",
+    "target_industry": "agriculture",
+    "demand_multiplier": 1.9,
+    "house_allocation": 2,
+    "description": "Rain finally breaks the drought. Agricultural futures stabilize.",
+    "flavor_text": "The land drinks deep."
+  },
+  {
+    "id": "clinical_breakthrough",
+    "target_industry": "pharmaceuticals",
+    "demand_multiplier": 3.0,
+    "house_allocation": 3,
+    "description": "A major drug trial shows promising results.",
+    "flavor_text": "Hope comes in pill form."
+  },
+  {
+    "id": "streaming_wars",
+    "target_industry": "entertainment",
+    "demand_multiplier": 2.4,
+    "house_allocation": 3,
+    "description": "Competition between streaming platforms drives content spending.",
+    "flavor_text": "Content is king."
+  }
+]
